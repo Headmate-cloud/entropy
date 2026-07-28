@@ -9,6 +9,46 @@ AU + VST3 + Standalone. Gebaut mit JUCE 8.
 
 ---
 
+## Download (fertig gebaut, kein Xcode nötig)
+
+Die einfachste Variante: fertiges ZIP von der [**Releases-Seite**](../../releases/latest)
+herunterladen — enthält AU, VST3 und die Standalone-App als Universal-Binary
+(läuft nativ auf Apple Silicon **und** Intel-Macs, macOS 10.13+/11+).
+
+1. ZIP entpacken
+2. `Entropy.component` nach `~/Library/Audio/Plug-Ins/Components/` kopieren
+3. `Entropy.vst3` nach `~/Library/Audio/Plug-Ins/VST3/` kopieren
+4. In der DAW nach neuen Plugins scannen lassen
+
+**Erste Öffnung meckert macOS?** Siehe [Gatekeeper-Warnung](#gatekeeper-warnung-beim-ersten-öffnen)
+unten — das Plugin ist nicht mit einem kostenpflichtigen Apple-Entwicklerzertifikat
+signiert, macOS zeigt deshalb einmalig eine Warnung.
+
+Lieber selbst bauen (z. B. um am Code weiterzuentwickeln)? Weiter unten steht wie.
+
+---
+
+## Gatekeeper-Warnung beim ersten Öffnen
+
+Da Entropy nicht mit einem kostenpflichtigen Apple-Entwicklerzertifikat signiert
+und notarisiert ist, zeigt macOS beim allerersten Start eine Warnung wie
+*"Entropy kann nicht geöffnet werden, da der Entwickler nicht verifiziert werden
+kann"*. Das ist normal bei kostenlosen Open-Source-Plugins ohne Apple-Abo — der
+Code ist hier komplett einsehbar, falls du ihm nicht "blind" vertrauen willst.
+
+**So öffnest du es trotzdem:**
+
+- **Standalone-App:** Rechtsklick (oder Control-Klick) auf `Entropy.app` → **Öffnen**
+  wählen → im Dialog nochmal **Öffnen** bestätigen. Das musst du nur beim allerersten
+  Mal machen.
+- **AU/VST3 in der DAW:** Meist reicht es, wenn du die Standalone-App einmal wie
+  oben freigegeben hast — macOS merkt sich das für den Entwickler. Falls die DAW das
+  Plugin trotzdem blockiert: **Systemeinstellungen → Datenschutz & Sicherheit** öffnen,
+  ganz unten erscheint ein Hinweis auf die blockierte App/das Plugin — dort auf
+  **"Trotzdem öffnen"** klicken.
+
+---
+
 ## Was du brauchst (Mac, einmalig)
 
 - **Xcode** (aus dem App Store) + Command Line Tools:
