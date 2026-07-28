@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="Design/entropy_panel.png" alt="Entropy" width="380">
+<img src="Design/entropy_ui.png" alt="Entropy — random sound generator synth" width="460">
 
 # ENTROPY
 
@@ -20,8 +20,6 @@ The goal isn't just randomness — it's random sounds that are actually *usable*
 
 > [!NOTE]
 > Entropy is early and actively being improved. Ideas and feedback are very welcome — open an issue or drop a suggestion.
-
-<!-- Tip: drag an in-DAW screenshot in here on GitHub to show it in action. -->
 
 ## Features
 
