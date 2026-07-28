@@ -1,0 +1,5 @@
+build/
+*.o
+.DS_Store
+.claude/
+Design/entropy_panel_full.png.bak
